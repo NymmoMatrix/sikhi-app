@@ -1,9 +1,27 @@
 {
- "count": 51,
+ "count": 53,
  "first": "2026-10-01",
- "last": "2026-11-20",
- "updated": "2026-11-20T05:30:20+00:00",
+ "last": "2026-11-22",
+ "updated": "2026-11-22T15:10:33+00:00",
  "days": [
+  {
+   "date": "2026-11-22",
+   "raag": "Raag Sorath",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 604,
+   "shabads": 1,
+   "verses": 16,
+   "first": "ਸੋਰਠਿ ਮਹਲਾ ੪ ਘਰੁ ੧"
+  },
+  {
+   "date": "2026-11-21",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 706,
+   "shabads": 2,
+   "verses": 11,
+   "first": "ਸਲੋਕ ॥"
+  },
   {
    "date": "2026-11-20",
    "raag": "Raag Jaithsree",
