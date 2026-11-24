@@ -1,9 +1,18 @@
 {
- "count": 54,
+ "count": 55,
  "first": "2026-10-01",
- "last": "2026-11-23",
- "updated": "2026-11-23T05:30:18+00:00",
+ "last": "2026-11-24",
+ "updated": "2026-11-24T05:30:18+00:00",
  "days": [
+  {
+   "date": "2026-11-24",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 704,
+   "shabads": 8,
+   "verses": 42,
+   "first": "ਜੈਤਸਰੀ ਮਹਲਾ ੫ ਘਰੁ ੨ ਛੰਤ"
+  },
   {
    "date": "2026-11-23",
    "raag": "Raag Sorath",
