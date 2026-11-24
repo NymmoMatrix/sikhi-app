@@ -549,6 +549,15 @@ function setPlayIcon(playing) {
   b.setAttribute('aria-label', playing ? 'Pause' : 'Play');
 }
 
+function skipAudio(delta) {
+  const el = AU.el;
+  if (!el) return;
+  const max = isFinite(el.duration) && el.duration > 0 ? el.duration : Infinity;
+  el.currentTime = Math.max(0, Math.min(max, (el.currentTime || 0) + delta));
+  onAudioTick();
+  savePos();
+}
+
 /* Keyed on the element's own bani, never on AU.bani: the 'pause' event fires
    asynchronously, so after a bani switch AU.bani is already the NEW bani while
    the element still holds the old position — saving then would clobber it. */
@@ -656,6 +665,8 @@ async function setupAudio(b) {
       });
       navigator.mediaSession.setActionHandler('play', () => audioEl().play().catch(() => {}));
       navigator.mediaSession.setActionHandler('pause', () => audioEl().pause());
+      navigator.mediaSession.setActionHandler('seekbackward', d => skipAudio(-(d?.seekOffset || 30)));
+      navigator.mediaSession.setActionHandler('seekforward', d => skipAudio(d?.seekOffset || 30));
     } catch {}
   }
 }
@@ -966,6 +977,8 @@ $('#audioPlay').onclick = () => {
   const el = audioEl();
   if (el.paused) el.play().catch(() => {}); else el.pause();
 };
+$('#audioBack30').onclick = () => skipAudio(-30);
+$('#audioFwd30').onclick = () => skipAudio(30);
 $$('#audioRates .ab-rate').forEach(b => {
   b.onclick = () => setRate(parseFloat(b.dataset.rate));
 });

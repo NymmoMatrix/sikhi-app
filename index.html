@@ -168,7 +168,9 @@
   <!-- listen-along player: shown only for banis that have a recitation -->
   <div class="audio-bar" id="audioBar" hidden>
     <div class="ab-row">
+      <button class="ab-skip" id="audioBack30" aria-label="Back 30 seconds" title="Back 30 seconds">↺30</button>
       <button class="ab-play" id="audioPlay" aria-label="Play">▶</button>
+      <button class="ab-skip" id="audioFwd30" aria-label="Forward 30 seconds" title="Forward 30 seconds">30↻</button>
       <div class="ab-mid">
         <input type="range" id="audioSeek" min="0" max="1000" value="0" step="1" aria-label="Seek">
         <div class="ab-times"><span id="audioNow">0:00</span><span id="audioDur">0:00</span></div>
