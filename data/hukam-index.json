@@ -1,9 +1,18 @@
 {
- "count": 55,
+ "count": 56,
  "first": "2026-10-01",
- "last": "2026-11-24",
- "updated": "2026-11-24T05:30:18+00:00",
+ "last": "2026-11-25",
+ "updated": "2026-11-25T05:30:17+00:00",
  "days": [
+  {
+   "date": "2026-11-25",
+   "raag": "Raag Gujri",
+   "writer": "Guru Nanak Dev Ji",
+   "ang": 504,
+   "shabads": 1,
+   "verses": 19,
+   "first": "ਗੂਜਰੀ ਮਹਲਾ ੧ ॥"
+  },
   {
    "date": "2026-11-24",
    "raag": "Raag Jaithsree",
