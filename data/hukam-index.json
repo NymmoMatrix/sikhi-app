@@ -1,9 +1,18 @@
 {
- "count": 57,
+ "count": 58,
  "first": "2026-10-01",
- "last": "2026-11-26",
- "updated": "2026-11-27T01:44:18+00:00",
+ "last": "2026-11-27",
+ "updated": "2026-11-27T23:24:29+00:00",
  "days": [
+  {
+   "date": "2026-11-27",
+   "raag": "Raag Baihaaree",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 719,
+   "shabads": 1,
+   "verses": 7,
+   "first": "ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"
+  },
   {
    "date": "2026-11-26",
    "raag": "Raag Sorath",
