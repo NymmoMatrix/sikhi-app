@@ -1,9 +1,18 @@
 {
- "count": 59,
+ "count": 60,
  "first": "2026-10-01",
- "last": "2026-11-28",
- "updated": "2026-11-28T23:33:51+00:00",
+ "last": "2026-11-29",
+ "updated": "2026-11-29T05:30:32+00:00",
  "days": [
+  {
+   "date": "2026-11-29",
+   "raag": "Raag Sorath",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 609,
+   "shabads": 1,
+   "verses": 11,
+   "first": "ਸੋਰਠਿ ਮਹਲਾ ੫ ॥"
+  },
   {
    "date": "2026-11-28",
    "raag": "Raag Sorath",
