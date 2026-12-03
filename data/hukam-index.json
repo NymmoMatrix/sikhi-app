@@ -1,9 +1,18 @@
 {
- "count": 63,
+ "count": 64,
  "first": "2026-10-01",
- "last": "2026-12-02",
- "updated": "2026-12-02T05:30:32+00:00",
+ "last": "2026-12-03",
+ "updated": "2026-12-03T05:30:33+00:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "raag": "Raag Tilang",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 725,
+   "shabads": 1,
+   "verses": 45,
+   "first": "ਤਿਲੰਗ ਮਹਲਾ ੪ ॥"
+  },
   {
    "date": "2026-12-02",
    "raag": "Raag Dhanaasree",
