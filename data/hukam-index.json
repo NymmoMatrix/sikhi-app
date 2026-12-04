@@ -1,9 +1,18 @@
 {
- "count": 64,
+ "count": 65,
  "first": "2026-10-01",
- "last": "2026-12-03",
- "updated": "2026-12-03T05:30:33+00:00",
+ "last": "2026-12-04",
+ "updated": "2026-12-04T05:30:33+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Amar Daas Ji",
+   "ang": 665,
+   "shabads": 1,
+   "verses": 19,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੩ ॥"
+  },
   {
    "date": "2026-12-03",
    "raag": "Raag Tilang",
