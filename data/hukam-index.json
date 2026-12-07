@@ -1,9 +1,18 @@
 {
- "count": 67,
+ "count": 68,
  "first": "2026-10-01",
- "last": "2026-12-06",
- "updated": "2026-12-06T05:30:15+00:00",
+ "last": "2026-12-07",
+ "updated": "2026-12-07T05:30:14+00:00",
  "days": [
+  {
+   "date": "2026-12-07",
+   "raag": "Raag Vadhans",
+   "writer": "Guru Amar Daas Ji",
+   "ang": 594,
+   "shabads": 2,
+   "verses": 11,
+   "first": "ਸਲੋਕੁ ਮਃ ੩ ॥"
+  },
   {
    "date": "2026-12-06",
    "raag": "Raag Tilang",
