@@ -415,6 +415,16 @@ main{max-width:720px;margin:0 auto;padding:1rem 1.1rem 2.5rem}
 .hi-verse{display:block;margin-top:.35rem;font-size:.92rem;line-height:1.5;font-family:'Gurmukhi Serif',var(--sans)}
 .hukam-back{margin-top:.9rem}
 
+/* daily hukamnama audio — streams the SGPC recitation for the shown date */
+.hukam-audio{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.95rem 0 0}
+.hukam-play{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem .95rem;border:1px solid var(--accent);border-radius:999px;background:var(--accent-tint);color:var(--accent-deep);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
+.hukam-play:active{transform:translateY(1px)}
+.hukam-play.playing{background:var(--accent);color:#fff}
+.hp-icon{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent;display:inline-block}
+.hukam-time{font-size:.78rem;color:var(--muted)}
+.hukam-katha{margin-left:auto;font-size:.78rem;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+.hukam-katha:hover{color:var(--accent-deep)}
+
 /* ───────────── update bar ───────────── */
 #updateBar{
   position:fixed;left:0;right:0;top:0;z-index:60;

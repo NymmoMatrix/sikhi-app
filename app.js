@@ -225,6 +225,69 @@ function renderHukamCard() {
   $('#hukamLine').textContent = h ? firstLine(h) : '…';
 }
 
+/* ── SGPC daily Hukamnama audio ────────────────────────────────────────────
+   hs.sgpc.net publishes the day's recitation from Darbar Sahib at a
+   *predictable, dated* path — SGPCNET<DDMMYY>.mp3 (and katha<DDMMYY>.mp3 for
+   the katha) — so any past day's audio is addressable without scraping. Files
+   were still live back to 2020 when this was wired (2026-12-08). Nothing is
+   fetched daily for the audio itself: the date in the hukamnama supplies the
+   URL. SGPC sends no CORS header, so <audio> streaming works but a fetch()/
+   cache of the mp3 does not — hence no offline copy here. */
+function sgpcDateStamp(g) {
+  if (!g) return null;
+  const dd = String(g.date).padStart(2, '0');
+  const mm = String(g.month).padStart(2, '0');
+  const yy = String(g.year % 100).padStart(2, '0');
+  return dd + mm + yy;
+}
+function hukamAudioUrls(h) {
+  const stamp = sgpcDateStamp(h?.date?.gregorian);
+  if (!stamp) return null;
+  return {
+    audio: 'https://hs.sgpc.net/hukamnamaaudio/SGPCNET' + stamp + '.mp3',
+    katha: 'https://hs.sgpc.net/kathaaudio/katha' + stamp + '.mp3',
+  };
+}
+/* one shared element: switching days or tabs must never leave two playing */
+let hukamAudioEl = null;
+function stopHukamAudio() {
+  if (!hukamAudioEl) return;
+  hukamAudioEl.pause();
+  hukamAudioEl.removeAttribute('src');
+  hukamAudioEl.load();
+  hukamAudioEl = null;
+}
+function wireHukamAudio(urls) {
+  const btn = $('#hukamPlay');
+  if (!btn || !urls) return;
+  const label = $('#hukamPlayLabel');
+  const time = $('#hukamTime');
+  let el = hukamAudioEl;
+  if (el && el.dataset.stamp !== urls.audio) stopHukamAudio();
+  if (!hukamAudioEl) {
+    el = new Audio();
+    el.preload = 'none';
+    el.dataset.stamp = urls.audio;
+    hukamAudioEl = el;
+    el.addEventListener('timeupdate', () => {
+      if (time) time.textContent = mmss(el.currentTime) + (isFinite(el.duration) && el.duration ? ' / ' + mmss(el.duration) : '');
+    });
+    el.addEventListener('play', () => { if (label) label.textContent = 'Pause'; btn.classList.add('playing'); });
+    el.addEventListener('pause', () => { if (label) label.textContent = 'Play hukamnama'; btn.classList.remove('playing'); });
+    el.addEventListener('ended', () => { if (label) label.textContent = 'Play again'; btn.classList.remove('playing'); if (time) time.textContent = ''; });
+    el.addEventListener('error', () => {
+      btn.classList.remove('playing');
+      if (label) label.textContent = 'Play hukamnama';
+      if (time) time.textContent = 'SGPC has not posted this day’s audio yet';
+    });
+  }
+  btn.onclick = async () => {
+    if (!el.getAttribute('src')) el.setAttribute('src', urls.audio);
+    if (el.paused) { try { await el.play(); } catch { toast('Could not play the audio'); } }
+    else el.pause();
+  };
+}
+
 function renderHukam() {
   const el = $('#hukamBody');
   const h = S.hukam;
@@ -243,11 +306,19 @@ function renderHukam() {
   }
   const d = h.date?.gregorian;
   const dateStr = d ? new Date(d.year, d.month - 1, d.date).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : '';
+  const au = hukamAudioUrls(h);
   let html = `<div class="hukam-head">
       <p class="card-kicker">${S.hukamDate ? 'Hukamnama · archive' : 'Hukamnama'}</p>
       <h2>${esc(dateStr)}</h2>
       <p class="hukam-meta">From Sri Harmandir Sahib · daily order</p>
       ${h._stale ? '<p class="hukam-src">offline copy — will refresh when online</p>' : ''}
+      ${au ? `<div class="hukam-audio">
+        <button class="hukam-play" id="hukamPlay" aria-label="Play the hukamnama audio from Sri Harmandir Sahib">
+          <span class="hp-icon" aria-hidden="true"></span><span id="hukamPlayLabel">Play hukamnama</span>
+        </button>
+        <span class="hukam-time" id="hukamTime"></span>
+        <a class="hukam-katha" href="${esc(au.katha)}" target="_blank" rel="noopener" title="Full katha from Darbar Sahib (large file)">Katha ↗</a>
+      </div>` : ''}
       ${S.hukamDate ? '<button class="btn-ghost hukam-back" id="hukamToday">← Back to today</button>' : ''}
     </div>`;
   for (const sh of (h.shabads || [])) {
@@ -266,6 +337,7 @@ function renderHukam() {
     }
   }
   el.innerHTML = html;
+  wireHukamAudio(au);
   const back = $('#hukamToday');
   if (back) back.onclick = () => loadHukamnama().then(renderHukamArchive);
 }
@@ -875,6 +947,7 @@ function scrollMain(opts) {
 
 function show(view) {
   S.view = view;
+  if (view !== 'hukamnama') stopHukamAudio();   // never keep the Hukamnama playing off-screen
   for (const v of ['today', 'hukamnama', 'nitnem', 'saakhi', 'reflect'])
     $('#view-' + v).hidden = v !== view;
   $$('.tab').forEach(t => t.classList.toggle('on', t.dataset.view === view));
