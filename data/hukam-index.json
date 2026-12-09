@@ -1,9 +1,18 @@
 {
- "count": 68,
+ "count": 69,
  "first": "2026-10-01",
- "last": "2026-12-07",
- "updated": "2026-12-07T05:30:14+00:00",
+ "last": "2026-12-08",
+ "updated": "2026-12-09T05:30:14+00:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "raag": "Raag Sorath",
+   "writer": "Guru Tegh Bahaadur Ji",
+   "ang": 632,
+   "shabads": 1,
+   "verses": 9,
+   "first": "ਸੋਰਠਿ ਮਹਲਾ ੯ ॥"
+  },
   {
    "date": "2026-12-07",
    "raag": "Raag Vadhans",
