@@ -1,9 +1,27 @@
 {
- "count": 70,
+ "count": 72,
  "first": "2026-10-01",
- "last": "2026-12-09",
- "updated": "2026-12-10T05:30:14+00:00",
+ "last": "2026-12-11",
+ "updated": "2026-12-11T05:30:14+00:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Amar Daas Ji",
+   "ang": 666,
+   "shabads": 1,
+   "verses": 10,
+   "first": "ਰਾਗੁ ਧਨਾਸਿਰੀ ਮਹਲਾ ੩ ਘਰੁ ੪"
+  },
+  {
+   "date": "2026-12-10",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 708,
+   "shabads": 2,
+   "verses": 11,
+   "first": "ਸਲੋਕ ॥"
+  },
   {
    "date": "2026-12-09",
    "raag": "Raag Jaithsree",
