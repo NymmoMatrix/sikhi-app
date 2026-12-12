@@ -1,9 +1,18 @@
 {
- "count": 72,
+ "count": 73,
  "first": "2026-10-01",
- "last": "2026-12-11",
- "updated": "2026-12-11T05:30:14+00:00",
+ "last": "2026-12-12",
+ "updated": "2026-12-12T05:30:14+00:00",
  "days": [
+  {
+   "date": "2026-12-12",
+   "raag": "Raag Tilang",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 723,
+   "shabads": 1,
+   "verses": 17,
+   "first": "ਤਿਲੰਗ ਘਰੁ ੨ ਮਹਲਾ ੫ ॥"
+  },
   {
    "date": "2026-12-11",
    "raag": "Raag Dhanaasree",
