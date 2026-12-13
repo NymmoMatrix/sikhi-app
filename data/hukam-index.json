@@ -1,9 +1,18 @@
 {
- "count": 73,
+ "count": 74,
  "first": "2026-10-01",
- "last": "2026-12-12",
- "updated": "2026-12-12T05:30:14+00:00",
+ "last": "2026-12-13",
+ "updated": "2026-12-13T05:30:08+00:00",
  "days": [
+  {
+   "date": "2026-12-13",
+   "raag": "Raag Sorath",
+   "writer": "Guru Tegh Bahaadur Ji",
+   "ang": 634,
+   "shabads": 1,
+   "verses": 9,
+   "first": "ਸੋਰਠਿ ਮਹਲਾ ੯ ॥"
+  },
   {
    "date": "2026-12-12",
    "raag": "Raag Tilang",
