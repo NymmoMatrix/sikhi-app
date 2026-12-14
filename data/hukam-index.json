@@ -1,9 +1,18 @@
 {
- "count": 74,
+ "count": 75,
  "first": "2026-10-01",
- "last": "2026-12-13",
- "updated": "2026-12-13T05:30:08+00:00",
+ "last": "2026-12-14",
+ "updated": "2026-12-14T05:30:25+00:00",
  "days": [
+  {
+   "date": "2026-12-14",
+   "raag": "Raag Dhanaasree",
+   "writer": "Bhagat Kabeer Ji",
+   "ang": 692,
+   "shabads": 1,
+   "verses": 6,
+   "first": "ਜੋ ਜਨੁ ਭਾਉ ਭਗਤਿ ਕਛੁ ਜਾਨੈ ਤਾ ਕਉ ਅਚਰਜੁ ਕਾਹੋ ॥"
+  },
   {
    "date": "2026-12-13",
    "raag": "Raag Sorath",
