@@ -1,9 +1,18 @@
 {
- "count": 75,
+ "count": 76,
  "first": "2026-10-01",
- "last": "2026-12-14",
- "updated": "2026-12-14T05:30:25+00:00",
+ "last": "2026-12-15",
+ "updated": "2026-12-15T05:30:26+00:00",
  "days": [
+  {
+   "date": "2026-12-15",
+   "raag": "Raag Sorath",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 614,
+   "shabads": 1,
+   "verses": 11,
+   "first": "ਸੋਰਠਿ ਮਹਲਾ ੫ ॥"
+  },
   {
    "date": "2026-12-14",
    "raag": "Raag Dhanaasree",
