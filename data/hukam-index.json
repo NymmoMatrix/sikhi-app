@@ -1,9 +1,18 @@
 {
- "count": 77,
+ "count": 78,
  "first": "2026-10-01",
- "last": "2026-12-16",
- "updated": "2026-12-16T05:30:26+00:00",
+ "last": "2026-12-17",
+ "updated": "2026-12-17T05:30:31+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "raag": "Raag Tilang",
+   "writer": "Guru Nanak Dev Ji",
+   "ang": 722,
+   "shabads": 1,
+   "verses": 21,
+   "first": "ਤਿਲੰਗ ਮਃ ੧ ॥"
+  },
   {
    "date": "2026-12-16",
    "raag": "Raag Sorath",
