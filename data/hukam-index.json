@@ -1,9 +1,18 @@
 {
- "count": 78,
+ "count": 79,
  "first": "2026-10-01",
- "last": "2026-12-17",
- "updated": "2026-12-17T05:30:31+00:00",
+ "last": "2026-12-18",
+ "updated": "2026-12-18T22:29:36+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 666,
+   "shabads": 1,
+   "verses": 12,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ"
+  },
   {
    "date": "2026-12-17",
    "raag": "Raag Tilang",
