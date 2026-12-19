@@ -1,9 +1,18 @@
 {
- "count": 79,
+ "count": 80,
  "first": "2026-10-01",
- "last": "2026-12-18",
- "updated": "2026-12-18T22:29:36+00:00",
+ "last": "2026-12-19",
+ "updated": "2026-12-19T05:30:16+00:00",
  "days": [
+  {
+   "date": "2026-12-19",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 709,
+   "shabads": 2,
+   "verses": 11,
+   "first": "ਸਲੋਕ ॥"
+  },
   {
    "date": "2026-12-18",
    "raag": "Raag Dhanaasree",
