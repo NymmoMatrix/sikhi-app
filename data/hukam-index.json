@@ -1,9 +1,18 @@
 {
- "count": 80,
+ "count": 81,
  "first": "2026-10-01",
- "last": "2026-12-19",
- "updated": "2026-12-19T05:30:16+00:00",
+ "last": "2026-12-20",
+ "updated": "2026-12-20T05:30:16+00:00",
  "days": [
+  {
+   "date": "2026-12-20",
+   "raag": "Raag Dhanaasree",
+   "writer": "Bhagat Ravi Daas Ji",
+   "ang": 694,
+   "shabads": 1,
+   "verses": 8,
+   "first": "ਧਨਾਸਰੀ ਭਗਤ ਰਵਿਦਾਸ ਜੀ ਕੀ"
+  },
   {
    "date": "2026-12-19",
    "raag": "Raag Jaithsree",
