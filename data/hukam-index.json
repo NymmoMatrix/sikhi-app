@@ -1,9 +1,18 @@
 {
- "count": 82,
+ "count": 83,
  "first": "2026-10-01",
- "last": "2026-12-21",
- "updated": "2026-12-21T05:30:16+00:00",
+ "last": "2026-12-22",
+ "updated": "2026-12-22T05:30:08+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "raag": "Raag Sorath",
+   "writer": "Guru Amar Daas Ji",
+   "ang": 645,
+   "shabads": 3,
+   "verses": 15,
+   "first": "ਸਲੋਕੁ ਮਃ ੩ ॥"
+  },
   {
    "date": "2026-12-21",
    "raag": "Raag Dhanaasree",
