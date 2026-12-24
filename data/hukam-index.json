@@ -1,9 +1,18 @@
 {
- "count": 84,
+ "count": 85,
  "first": "2026-10-01",
- "last": "2026-12-23",
- "updated": "2026-12-23T05:30:08+00:00",
+ "last": "2026-12-24",
+ "updated": "2026-12-24T05:30:07+00:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "raag": "Raag Soohee",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 733,
+   "shabads": 1,
+   "verses": 11,
+   "first": "ਸੂਹੀ ਮਹਲਾ ੪ ਘਰੁ ੬"
+  },
   {
    "date": "2026-12-23",
    "raag": "Raag Dhanaasree",
