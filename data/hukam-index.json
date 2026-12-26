@@ -1,9 +1,18 @@
 {
- "count": 86,
+ "count": 87,
  "first": "2026-10-01",
- "last": "2026-12-25",
- "updated": "2026-12-25T05:30:08+00:00",
+ "last": "2026-12-26",
+ "updated": "2026-12-26T05:30:09+00:00",
  "days": [
+  {
+   "date": "2026-12-26",
+   "raag": "Raag Tilang",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 725,
+   "shabads": 1,
+   "verses": 45,
+   "first": "ਤਿਲੰਗ ਮਹਲਾ ੪ ॥"
+  },
   {
    "date": "2026-12-25",
    "raag": "Raag Jaithsree",
