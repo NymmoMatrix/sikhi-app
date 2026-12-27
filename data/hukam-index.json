@@ -1,9 +1,18 @@
 {
- "count": 87,
+ "count": 88,
  "first": "2026-10-01",
- "last": "2026-12-26",
- "updated": "2026-12-26T05:30:09+00:00",
+ "last": "2026-12-27",
+ "updated": "2026-12-27T05:30:09+00:00",
  "days": [
+  {
+   "date": "2026-12-27",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Nanak Dev Ji",
+   "ang": 662,
+   "shabads": 1,
+   "verses": 21,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੧ ॥"
+  },
   {
    "date": "2026-12-26",
    "raag": "Raag Tilang",
