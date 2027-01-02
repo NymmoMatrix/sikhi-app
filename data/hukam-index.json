@@ -1,9 +1,54 @@
 {
- "count": 88,
+ "count": 93,
  "first": "2026-10-01",
- "last": "2026-12-27",
- "updated": "2026-12-27T05:30:09+00:00",
+ "last": "2027-01-01",
+ "updated": "2027-01-02T03:18:54+00:00",
  "days": [
+  {
+   "date": "2027-01-01",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 696,
+   "shabads": 1,
+   "verses": 12,
+   "first": "ਜੈਤਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ"
+  },
+  {
+   "date": "2026-12-31",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Nanak Dev Ji",
+   "ang": 661,
+   "shabads": 1,
+   "verses": 19,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੧ ॥"
+  },
+  {
+   "date": "2026-12-30",
+   "raag": "Raag Jaithsree",
+   "writer": "Guru Raam Daas Ji",
+   "ang": 696,
+   "shabads": 1,
+   "verses": 12,
+   "first": "ਜੈਤਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ"
+  },
+  {
+   "date": "2026-12-29",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 675,
+   "shabads": 1,
+   "verses": 7,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੫ ॥"
+  },
+  {
+   "date": "2026-12-28",
+   "raag": "Raag Dhanaasree",
+   "writer": "Guru Arjan Dev Ji",
+   "ang": 678,
+   "shabads": 1,
+   "verses": 11,
+   "first": "ਧਨਾਸਰੀ ਮਹਲਾ ੫ ॥"
+  },
   {
    "date": "2026-12-27",
    "raag": "Raag Dhanaasree",
